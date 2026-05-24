@@ -16,7 +16,7 @@ Sales_Data_Analysis/
 
 ---
 
-## 📌 Dataset
+##  Dataset
 
 **Source:** [Superstore Dataset — Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final/data)
 
@@ -82,7 +82,7 @@ The dataset contains **9,994 retail transactions** from a US-based superstore sp
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Clone this repository:
    ```bash
