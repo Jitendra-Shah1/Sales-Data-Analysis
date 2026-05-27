@@ -86,7 +86,7 @@ The dataset contains **9,994 retail transactions** from a US-based superstore sp
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/sales-data-analysis.git
+   git clone https://github.com/Jitendra-Shah1/Sales-Data-Analysis.git
    cd sales-data-analysis
    ```
 
